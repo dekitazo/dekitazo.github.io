@@ -77,7 +77,7 @@
   // サーバー（config.js の api）があればシートを直接直す。なければ data/*.js を読んでこの端末に控える
   (function () {
     var api = (window.DEKITAZO_CONFIG || {}).api;
-    var list = api ? ["check.js"] : ["data/index.js", "data/rika3.js", "data/rekishi.js", "check.js"];
+    var list = api ? ["check.js"] : ["data/index.js", "data/rika3.js", "data/moshi2612.js", "data/rekishi.js", "data/komin.js", "data/sugaku.js", "check.js"];
     (function next(i) { if (i >= list.length) return; var s = document.createElement("script"); s.src = list[i]; s.onload = function () { next(i + 1); }; document.body.appendChild(s); })(0);
   })();
 </script>

@@ -21,6 +21,7 @@
   const ui = Object.assign({ sort: "last", cls: "", open: {} }, lsGet("dekitazo.status.ui", {}));
   ui.open = {};                                   // 開いたカードは覚えない（開き直したら畳んでおく）
   ui.view = "status"; ui.rp = "week"; ui.rm = "count";   // 画面（状況／ランキング）、ランキングの期間と種類。開き直したら最初に戻す
+  ui.sub = "";                                    // 見ている科目（科目が 2 つ以上あるときだけ切り替えが出る。開き直したら先頭の科目）
   const saveUi = () => lsSet("dekitazo.status.ui", { sort: ui.sort, cls: ui.cls });
 
   // ---------- 表示の部品 ----------
@@ -37,7 +38,7 @@
   const FEW = 5;                                   // これより少ない単元は「まだ参考」として薄く出す
 
   const lastText = (s, now) => {
-    if (!s.last) return h("span", {}, "ログインだけ（まだ解いていない）");
+    if (!s.last) return h("span", {}, s.other ? "この科目はまだ解いていない" : "ログインだけ（まだ解いていない）");
     const ago = dayIdx(now) - dayIdx(s.last);
     const t = ago <= 0 ? "今日 " + hm(s.last) : ago === 1 ? "きのう " + hm(s.last) : md(s.last) + "（" + ago + "日前）";
     return h("span", { class: ago >= 3 ? "stop" : "" }, "最終 " + t);
@@ -115,10 +116,20 @@
     if (!API) return main.replaceChildren(h("p", { class: "msg" }, "サーバーの設定がありません（config.js の api）。"));
     if (!key || err === "key") return main.replaceChildren(keyForm(err === "key" ? "鍵がちがいます。" : ""));
     if (!D) return main.replaceChildren(h("p", { class: "msg" }, err || "読み込み中…"));
-    const now = D.at, units = D.units;
+    const now = D.at;
     $("at").textContent = md(now) + " " + hm(now) + " 時点" + (err ? "（" + err + "）" : "");
-    const real = D.students.filter(s => !s.test);
-    if (ui.view === "rank") return main.replaceChildren(...rankView(real).flat(Infinity).filter(Boolean));
+    // 科目が 2 つ以上あるときは科目を切り替えて見る（期間限定の科目など）。数字・単元・ランキングは選んだ科目だけのもの。
+    // 連続日数は全科目を通した数。終わった（有効でない）科目も、結果を見られるように残す
+    const subs = (D.subjects || []).filter(x => x.units && x.units.length);
+    const multi = subs.length > 1 && D.students.some(s => s.s);
+    if (!subs.some(x => x.id === ui.sub)) ui.sub = subs[0] ? subs[0].id : "";
+    const cur = multi ? subs.find(x => x.id === ui.sub) : null;
+    const units = cur ? cur.units : D.units;
+    const Z = [0, 0];
+    const pick = s => { if (!cur) return s; const q = (s.s || {})[cur.id]; return Object.assign({}, s, q ? { t: q.t, w: q.w, m: q.m, a: q.a, u: q.u, last: q.last } : { t: Z, w: Z, m: Z, a: Z, u: {}, last: 0, other: !!s.last }); };
+    const subSeg = multi ? h("div", { style: "margin-top:12px" }, seg(ui.sub, subs.map(x => [x.id, (x.short || x.name) + (x.active === false ? "（終了）" : "")]), v => { ui.sub = v; ui.open = {}; render(); })) : null;
+    const real = D.students.filter(s => !s.test).map(pick);
+    if (ui.view === "rank") return main.replaceChildren(...[subSeg, rankView(real)].flat(Infinity).filter(Boolean));
     const classes = [...new Set(real.map(s => s.cls).filter(Boolean))];
     if (ui.cls && !classes.includes(ui.cls)) ui.cls = "";
     const all = real.filter(s => !ui.cls || s.cls === ui.cls);
@@ -131,6 +142,7 @@
     const sortSel = h("select", { "aria-label": "並び順", onchange: e => { ui.sort = e.target.value; saveUi(); render(); } }, Object.entries(SORTS).map(([k, v]) => h("option", { value: k, selected: k === ui.sort }, v[0])));
     const clsSel = classes.length > 1 ? h("select", { "aria-label": "クラス", onchange: e => { ui.cls = e.target.value; saveUi(); render(); } }, h("option", { value: "" }, "全クラス"), classes.map(c => h("option", { value: c, selected: c === ui.cls }, c))) : null;
     main.replaceChildren(...[
+      subSeg,
       h("div", { class: "tiles" },
         tile("始めた生徒", String(started.length), "/ " + all.length + "人", "解いた人 " + all.filter(s => s.a[0]).length + "人"),
         tile("今日解いた生徒", String(all.filter(s => s.t[0]).length), "人", "今週 " + all.filter(s => s.w[0]).length + "人"),
