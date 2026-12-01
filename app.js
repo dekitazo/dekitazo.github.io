@@ -107,7 +107,15 @@
     const rest = pool().filter(q => last[q.id] && last[q.id].ok).sort((a, b) => last[a.id].t - last[b.id].t);
     return [...wrong, ...unseen, ...rest].slice(0, SET_SIZE);
   };
-  const pickUnit = uid => shuffle(pool().filter(q => q.unit === uid)).slice(0, SET_SIZE);
+  // 単元の 10 問: まだ出ていない問題 → 前回まちがえた問題 → 正解してから時間がたった問題 の順に選び、出す順だけ混ぜる。
+  // （12/2 まではただの乱数で 10 問を選んでいた。30 問の単元で 5 回やっても 4 問ほど出ないまま残り、「ずっと出てこない問題がある」と報告があった）
+  const pickUnit = uid => {
+    const last = lastResult(), qs = pool().filter(q => q.unit === uid);
+    const unseen = shuffle(qs.filter(q => !last[q.id]));
+    const wrong = shuffle(qs.filter(q => last[q.id] && !last[q.id].ok));
+    const rest = qs.filter(q => last[q.id] && last[q.id].ok).sort((a, b) => last[a.id].t - last[b.id].t);
+    return shuffle([...unseen, ...wrong, ...rest].slice(0, SET_SIZE));
+  };
   const pickReview = () => { const last = lastResult(); return shuffle(pool().filter(q => last[q.id] && !last[q.id].ok)).slice(0, SET_SIZE); };
   const canReverse = C.canReverse, desc = C.desc;
   const makeItem = (q, reverse) => C.makeItem(q, reverse, QS());

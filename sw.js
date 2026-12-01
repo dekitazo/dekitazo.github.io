@@ -1,5 +1,5 @@
 // できたぞ service worker: アプリ本体はキャッシュ、問題データは新しいものを優先
-const VER = "dekitazo-v0.3.0-8354f3e4";
+const VER = "dekitazo-v0.3.0-c572caa8";
 const SHELL = ["./", "./index.html", "./style.css", "./config.js", "./core.js", "./app.js", "./manifest.webmanifest",
   "./img/flower.svg", "./img/force.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-180.png"];
 self.addEventListener("install", e => {
