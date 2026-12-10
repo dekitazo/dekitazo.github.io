@@ -21,13 +21,13 @@
 <rect x="225" y="152" width="6" height="16" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(8 228 160)"/>
 <text x="210" y="212" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">ウ</text>
 <circle cx="291" cy="160" r="32" fill="#fff8e1" stroke="#8d6e2f" stroke-width="1.5"/>
-<rect x="268" y="141" width="6" height="26" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 271 154)"/>
-<rect x="276" y="141" width="6" height="26" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 279 154)"/>
-<rect x="284" y="141" width="6" height="26" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 287 154)"/>
-<rect x="292" y="141" width="6" height="26" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 295 154)"/>
-<rect x="301" y="143" width="6" height="14" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 304 150)"/>
-<rect x="309" y="143" width="6" height="14" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 312 150)"/>
-<rect x="301" y="161" width="6" height="14" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 304 168)"/>
-<rect x="309" y="161" width="6" height="14" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 312 168)"/>
+<rect x="267" y="141" width="6" height="26" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 270 154)"/>
+<rect x="276" y="141" width="6" height="26" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 279 154)"/>
+<rect x="285" y="141" width="6" height="26" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 288 154)"/>
+<rect x="294" y="141" width="6" height="26" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 297 154)"/>
+<rect x="303" y="143" width="6" height="14" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 306 150)"/>
+<rect x="311" y="143" width="6" height="14" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 314 150)"/>
+<rect x="303" y="161" width="6" height="14" rx="3" fill="#424242" stroke="#424242" stroke-width="1.5" transform="rotate(0 306 168)"/>
+<rect x="311" y="161" width="6" height="14" rx="3" fill="#fff" stroke="#424242" stroke-width="1.5" transform="rotate(0 314 168)"/>
 <text x="291" y="212" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">エ</text>
 </svg>

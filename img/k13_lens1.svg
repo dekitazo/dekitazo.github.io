@@ -49,5 +49,5 @@
 <circle cx="190" cy="100" r="3" fill="#e53935" stroke="#e53935" stroke-width="1"/>
 <rect x="184" y="106" width="12.1" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="190" y="118" font-size="13" fill="#e53935" text-anchor="middle" font-weight="bold">F</text>
 <rect x="124" y="5" width="52" height="15" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="150" y="16" font-size="12" fill="#1e88e5" text-anchor="middle">凸レンズ</text>
-<rect x="286" y="185" width="28" height="15" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="300" y="196" font-size="12" fill="#777" text-anchor="middle">光軸</text>
+<rect x="298" y="105" width="28" height="15" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="312" y="116" font-size="12" fill="#777" text-anchor="middle">光軸</text>
 </svg>

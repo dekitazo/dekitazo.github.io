@@ -25,7 +25,7 @@
 <text x="20" y="178" font-size="14" fill="#333" text-anchor="start" font-weight="bold">a</text>
 <text x="36" y="178" font-size="11" fill="#777" text-anchor="start">れき岩</text>
 <rect x="271" y="82" width="26" height="14" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="284" y="92" font-size="11" fill="#e53935" text-anchor="middle">断層</text>
-<rect x="93" y="133" width="94" height="13" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="140" y="142" font-size="10" fill="#333" text-anchor="middle">アンモナイトの化石</text>
+<rect x="103" y="133" width="94" height="13" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="150" y="142" font-size="10" fill="#333" text-anchor="middle">アンモナイトの化石</text>
 <rect x="102" y="73" width="64" height="13" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="134" y="82" font-size="10" fill="#333" text-anchor="middle">サンゴの化石</text>
 <text x="211" y="214" font-size="11" fill="#777" text-anchor="middle">がけに見える地層（a〜e は層の名前）</text>
 </svg>

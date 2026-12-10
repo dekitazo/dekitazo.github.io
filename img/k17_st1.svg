@@ -15,7 +15,7 @@
 <text x="78" y="101" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">D</text>
 <text x="78" y="123" font-size="10" fill="#777" text-anchor="middle">75m</text>
 <line x1="56" y1="36" x2="56" y2="20.9" stroke="#333" stroke-width="1.5" stroke-linecap="round"/><polygon points="56,16 59.1,23 52.9,23" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
-<text x="70" y="26" font-size="11" fill="#333" text-anchor="middle">北</text>
+<text x="42" y="26" font-size="11" fill="#333" text-anchor="middle">北</text>
 <text x="56" y="144" font-size="10" fill="#777" text-anchor="middle">地点と地表の標高</text>
 <line x1="128" y1="44" x2="134" y2="44" stroke="#333" stroke-width="1" stroke-linecap="round"/>
 <text x="124" y="48" font-size="11" fill="#333" text-anchor="end">0</text>
