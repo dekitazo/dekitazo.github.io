@@ -157,6 +157,7 @@ input.f:focus { outline: 2px solid var(--accent); border-color: transparent; }
 .seg button { flex: 1; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); border-radius: 12px; padding: 10px; font: inherit; font-weight: 700; cursor: pointer; }
 .seg button.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 /* 科目の切り替え: 科目が増えたら折り返す（5 つ並べると字が縦に割れた） */
+.subjrows { display: grid; gap: 8px; }
 .seg.subj { flex-wrap: wrap; }
 .seg.subj button { flex: 1 1 auto; white-space: nowrap; padding: 10px 12px; }
 

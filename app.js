@@ -215,13 +215,18 @@
 
   // ---------- ホーム ----------
   const greet = () => { const hr = new Date().getHours(); return hr < 11 ? "おはよう！" : hr < 18 ? "こんにちは！" : "こんばんは！"; };
-  const subjectBar = () => META.length > 1
-    ? h("div", { class: "seg subj", style: "margin-top:8px" }, META.map(s => h("button", { class: s.id === S.subject ? "on" : "", onclick: async () => {
-        S.subject = s.id; save();
-        if (ONLINE && !SUBJECTS.some(x => x.id === s.id)) { loading(); await loadSubject(s.id); }
-        screenHome();
-      } }, s.short || s.name)))
-    : null;
+  // 科目の釦は段に分ける: 1 段目＝理科（とそのほか）、2 段目＝社会（公民・歴史・地理）、3 段目＝数学
+  const subjRow = s => { const t = (s.name || "") + (s.short || ""); return /社会|公民|歴史|地理/.test(t) ? 1 : /数学/.test(t) ? 2 : 0; };
+  const subjectBar = () => {
+    if (META.length <= 1) return null;
+    const rows = [[], [], []]; META.forEach(s => rows[subjRow(s)].push(s));
+    const btn = s => h("button", { class: s.id === S.subject ? "on" : "", onclick: async () => {
+      S.subject = s.id; save();
+      if (ONLINE && !SUBJECTS.some(x => x.id === s.id)) { loading(); await loadSubject(s.id); }
+      screenHome();
+    } }, s.short || s.name);
+    return h("div", { class: "subjrows", style: "margin-top:8px" }, rows.filter(r => r.length).map(r => h("div", { class: "seg subj" }, r.map(btn))));
+  };
   const screenHome = () => {
     if (!S.student || (ONLINE && !S.student.token)) return screenSignup();
     if (!subj()) {

@@ -56,6 +56,17 @@
   .nums .v { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .nums .v small { font-weight: 600; color: var(--muted); font-size: 11px; }
   .nums .p { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); }
+  /* すべて: 科目ごとの 14 日の動き */
+  .act { margin-top: 9px; }
+  .act .al { display: flex; align-items: baseline; gap: 8px; font-size: 12px; }
+  .act .al b { font-size: 13px; white-space: nowrap; }
+  .act .al .fire { color: var(--accent); font-weight: 800; white-space: nowrap; }
+  .act .al .ar { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+  .days { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 3px; margin-top: 4px; }
+  .days i { display: block; height: 14px; border-radius: 4px; background: var(--line); }
+  .days i.lv1 { opacity: .35; } .days i.lv2 { opacity: .65; } .days i.lv3 { opacity: 1; }
+  .days i.today { outline: 1.5px solid var(--ink); outline-offset: 1px; }
+  .dcap { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); margin-top: 3px; }
   .stripbtn { display: block; width: 100%; border: 0; background: none; padding: 8px 0 0; margin: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
   .cap { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); font-weight: 700; margin-bottom: 3px; }
   .strip { display: grid; gap: 3px; }
@@ -75,7 +86,7 @@
   /* 切り替えの釦（状況／ランキング、今週／今月、正答数／正答率） */
   .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; background: var(--line); border-radius: 12px; padding: 3px; margin-top: 8px; }
   .seg button { border: 0; background: none; color: var(--muted); font: inherit; font-weight: 800; border-radius: 9px; padding: 7px 4px; min-height: 38px; cursor: pointer; touch-action: manipulation; }
-  .subseg .seg { grid-auto-flow: row; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
+  .subseg { display: grid; gap: 6px; } .subseg .seg { margin: 0; grid-auto-flow: row; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
   .subseg .seg button { white-space: nowrap; }
   .seg button.on { background: var(--card); color: var(--accent); box-shadow: 0 1px 4px rgba(80,50,10,.12); }
   .seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
