@@ -250,7 +250,7 @@
       const s = unitStats(u.id);
       return h("button", { class: "unit" + (s.total ? "" : " empty"), disabled: !s.total, onclick: () => screenUnit(u) },
         h("div", { class: "no" }, String(u.id)),
-        h("div", {}, h("div", { class: "name" }, u.name), s.total ? h("div", { class: "bar" }, h("i", { style: `width:${s.pct}%` })) : h("div", { class: "muted" }, "問題準備中")),
+        h("div", {}, h("div", { class: "name" }, u.name), s.total ? h("div", { class: "bar" }, h("i", { style: `width:${s.pct}%` })) : h("div", { class: "muted" }, QS().some(q => q.unit === u.id) ? "発展の問題だけ（⚙ 設定で「発展（B）まで」に）" : "問題準備中")),
         s.total ? h("div", { class: "pct" + (s.seen ? "" : " none") }, s.seen ? `${s.pct}%` : "未") : h("div", {}));
     }));
     show(h("div", {}, subjectBar(), hero,
