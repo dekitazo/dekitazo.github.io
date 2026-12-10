@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" font-family="sans-serif" font-size="13">
+<rect width="240" height="130" fill="#fff" rx="12"/>
+<g transform="translate(120.0,65.0) scale(1.9)"><path d="M 0 -9 Q -10 -18 -22 -12 L -22 14 Q -10 8 0 17 Q 10 8 22 14 L 22 -12 Q 10 -18 0 -9 Z" fill="none" stroke="#333" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><line x1="0" y1="-9" x2="0" y2="17" stroke="#333" stroke-width="2.6" stroke-linecap="round"/></g>
+</svg>
