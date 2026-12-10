@@ -92,7 +92,9 @@ h2 { font-size: 17px; margin: 18px 0 8px; }
 .prog .n { font-weight: 800; font-size: 14px; color: var(--muted); }
 .qcard { background: var(--card); border-radius: 20px; padding: 22px 18px; box-shadow: var(--shadow); min-height: 150px; display: flex; flex-direction: column; justify-content: center; }
 .qcard .tag { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
-.qcard .q { font-size: 19px; font-weight: 700; line-height: 1.55; }
+.qcard .q { font-size: 19px; font-weight: 700; line-height: 1.55; white-space: pre-line; }
+.choice > span:last-child { white-space: pre-line; }   /* 選択肢の中の改行（ア・イ・ウ の組み合わせ） */
+.qcard .q.longq { font-size: 16px; font-weight: 600; line-height: 1.6; }   /* 文 A〜D を並べる長い問い */
 .choices { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
 .choice {
   display: grid; grid-template-columns: 30px 1fr; align-items: center; gap: 10px; width: 100%; text-align: left;

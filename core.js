@@ -14,7 +14,7 @@ window.DEKITAZO_CORE = (() => {
   const uniq = arr => [...new Set(arr)];
   const distractors = (q, all) => {
     const taken = new Set([q.a]);
-    let d = shuffle(uniq((q.d || []).filter(x => x && x !== q.a))).slice(0, 3);
+    let d = shuffle(uniq((q.d || []).filter(x => x && x !== q.a))).slice(0, 5);   // 誤答は 5 個まで（6択。正誤の組み合わせ「AとB〜CとD」用）
     d.forEach(x => taken.add(x));
     // 問題文に選択肢が列挙されている（「A，B，Cのうち」）ときは、その中だけで出す（3択になることもある）
     if (d.length >= 2 && /のうち/.test(q.q)) return d;
@@ -90,7 +90,9 @@ window.DEKITAZO_CORE = (() => {
       const choices = shuffle([A, ...wrong]);
       return { q, reverse: true, prompt: `「${q.a}」の説明として正しいものはどれか。`, choices, answer: A };
     }
-    const choices = shuffle([q.a, ...distractors(q, all)]);
+    let choices = shuffle([q.a, ...distractors(q, all)]);
+    // 選択肢が全部「AとB」の形（文の正誤の組み合わせ）のときは、入試と同じく記号の順に並べる
+    if (choices.every(c => /^[A-Fア-カ]と[A-Fア-カ]$/.test(c))) choices = choices.slice().sort();
     return { q, reverse: false, prompt: q.q, choices, answer: q.a };
   };
   // 正解・不正解のときに出す文（アプリ本体と同じ）

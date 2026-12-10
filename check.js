@@ -66,7 +66,7 @@
         if (!res.ok) { toast(res.error === "teacher_key" ? "先生の鍵がちがいます" : "保存できませんでした（" + res.error + "）"); return false; }
         // 手元の1問も同じに直す
         Object.assign(q0, { q: body.q || q0.q, a: body.a || q0.a, exp: body.exp, note: body.note, checked: body.checked, active: body.active });
-        if (body.d.length) q0.d = body.d.slice(0, 3); else delete q0.d;
+        if (body.d.length) q0.d = body.d.slice(0, body.dn); else delete q0.d;
         const rv = {}; if (body.rb) rv.b = body.rb; if (body.rc) rv.c = body.rc; if (body.rd) rv.d = body.rd;
         if (Object.keys(rv).length) q0.rev = rv; else delete q0.rev;
         toast("シートに保存しました " + q0.id);
@@ -117,9 +117,12 @@
     // 編集
     const rv0 = q0.rev || {};
     const fq = h("textarea", { class: "f", rows: 3 }, e.q ?? q0.q);
-    const fa = h("input", { class: "f", value: e.a ?? q0.a });
+    // 改行のある答え・誤答（ア・イ・ウ を 1 行ずつ）は textarea で出す（input は改行を消してしまう）
+    const line = (v, ph) => String(v).includes("\n") ? h("textarea", { class: "f", rows: String(v).split("\n").length, placeholder: ph }, v) : h("input", { class: "f", placeholder: ph, value: v });
+    const fa = line(e.a ?? q0.a, "");
     const dd = (e.d || q0.d || []);
-    const fd = [0, 1, 2].map(i => h("input", { class: "f", placeholder: `誤答 ${i + 1}（空なら自動）`, value: dd[i] || "" }));
+    const DN = ALL.some(x => (x.d || []).length > 3) ? 5 : 3;   // 6択を使う科目では誤答の欄を 5 つ
+    const fd = Array.from({ length: DN }, (_, i) => line(dd[i] || "", `誤答 ${i + 1}（空なら自動）`));
     const fe = h("textarea", { class: "f", rows: 3 }, e.exp ?? q0.exp);
     const fn = h("textarea", { class: "f", rows: 2, placeholder: "メモ（例: この問題は削除、図が欲しい、言い回しを変えて）" }, noteOf(q0));
     const rp = (rev && rev.parts) || {};
@@ -132,7 +135,7 @@
     const auto = h("div", { class: "muted" }, "いま出ている誤答: " + C.distractors(q, ALL_EFF()).join(" / "));
     const btn = h("button", { class: "btn" }, "保存");
     btn.onclick = async () => {
-      const body = { q: fq.value.trim(), a: fa.value.trim(), d: fd.map(x => x.value.trim()).filter(Boolean), exp: fe.value.trim(), note: fn.value.trim(), checked: fc.checked, rb: frb.value.trim(), rc: frc.value.trim(), rd: frd.value.trim() };
+      const body = { q: fq.value.trim(), a: fa.value.trim(), d: fd.map(x => x.value.trim()).filter(Boolean), dn: DN, exp: fe.value.trim(), note: fn.value.trim(), checked: fc.checked, rb: frb.value.trim(), rc: frc.value.trim(), rd: frd.value.trim() };
       if (SHEET) body.active = fact.checked;
       if (!body.q || !body.a) return toast("問題文と答えは空にできません");
       btn.disabled = true; btn.textContent = "保存中…";

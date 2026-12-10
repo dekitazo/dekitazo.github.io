@@ -280,7 +280,7 @@
   };
   const screenQuestion = run => {
     const it = run.items[run.i], q = it.q;
-    const keys = ["1", "2", "3", "4"];
+    const keys = ["1", "2", "3", "4", "5", "6"];
     let answered = false;
     const verdict = h("div", { class: "verdict", hidden: true });
     const next = h("button", { class: "btn next", hidden: true, onclick: () => advance() }, run.i + 1 < run.items.length ? "次の問題 ›" : "結果を見る");
@@ -306,7 +306,7 @@
       h("div", { class: "qcard" },
         h("div", { class: "tag" }, `${unitName(q.unit)}　${q.level === "B" ? "発展" : "基礎"}　${it.reverse ? "用語→説明" : q.img ? "図" : ""}`),
         q.img ? h("img", { class: "fig", src: q.img, alt: "図" }) : null,
-        h("div", { class: "q" }, it.prompt)),
+        h("div", { class: "q" + (it.prompt.length > 70 || it.prompt.includes("\n") ? " longq" : "") }, it.prompt)),
       h("div", { class: "choices" }, btns),
       verdict, next
     ), { back: async () => { if (await ask("とちゅうでやめますか？ ここまでの記録は残ります。", "やめる", "つづける")) { document.onkeydown = null; flush(); screenHome(); } }, sub: run.title });
