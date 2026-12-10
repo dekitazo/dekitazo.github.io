@@ -216,7 +216,7 @@
   // ---------- ホーム ----------
   const greet = () => { const hr = new Date().getHours(); return hr < 11 ? "おはよう！" : hr < 18 ? "こんにちは！" : "こんばんは！"; };
   const subjectBar = () => META.length > 1
-    ? h("div", { class: "seg", style: "margin-top:8px" }, META.map(s => h("button", { class: s.id === S.subject ? "on" : "", onclick: async () => {
+    ? h("div", { class: "seg subj", style: "margin-top:8px" }, META.map(s => h("button", { class: s.id === S.subject ? "on" : "", onclick: async () => {
         S.subject = s.id; save();
         if (ONLINE && !SUBJECTS.some(x => x.id === s.id)) { loading(); await loadSubject(s.id); }
         screenHome();

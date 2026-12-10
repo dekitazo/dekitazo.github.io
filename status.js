@@ -127,7 +127,7 @@
     const units = cur ? cur.units : D.units;
     const Z = [0, 0];
     const pick = s => { if (!cur) return s; const q = (s.s || {})[cur.id]; return Object.assign({}, s, q ? { t: q.t, w: q.w, m: q.m, a: q.a, u: q.u, last: q.last } : { t: Z, w: Z, m: Z, a: Z, u: {}, last: 0, other: !!s.last }); };
-    const subSeg = multi ? h("div", { style: "margin-top:12px" }, seg(ui.sub, subs.map(x => [x.id, (x.short || x.name) + (x.active === false ? "（終了）" : "")]), v => { ui.sub = v; ui.open = {}; render(); })) : null;
+    const subSeg = multi ? h("div", { class: "subseg", style: "margin-top:12px" }, seg(ui.sub, subs.map(x => [x.id, (x.short || x.name) + (x.active === false ? "（終了）" : "")]), v => { ui.sub = v; ui.open = {}; render(); })) : null;
     const real = D.students.filter(s => !s.test).map(pick);
     if (ui.view === "rank") return main.replaceChildren(...[subSeg, rankView(real)].flat(Infinity).filter(Boolean));
     const classes = [...new Set(real.map(s => s.cls).filter(Boolean))];

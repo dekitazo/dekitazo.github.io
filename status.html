@@ -75,6 +75,8 @@
   /* 切り替えの釦（状況／ランキング、今週／今月、正答数／正答率） */
   .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; background: var(--line); border-radius: 12px; padding: 3px; margin-top: 8px; }
   .seg button { border: 0; background: none; color: var(--muted); font: inherit; font-weight: 800; border-radius: 9px; padding: 7px 4px; min-height: 38px; cursor: pointer; touch-action: manipulation; }
+  .subseg .seg { grid-auto-flow: row; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
+  .subseg .seg button { white-space: nowrap; }
   .seg button.on { background: var(--card); color: var(--accent); box-shadow: 0 1px 4px rgba(80,50,10,.12); }
   .seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   .rk { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
