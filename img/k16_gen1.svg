@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 236" font-family="sans-serif" font-size="13">
+<rect width="340" height="236" fill="#fff" rx="12"/>
+<text x="30" y="50" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">親</text>
+<text x="30" y="125" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">子</text>
+<text x="30" y="200" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">孫</text>
+<circle cx="110" cy="45" r="15" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5"/>
+<text x="110" y="76" font-size="11" fill="#333" text-anchor="middle">丸（純系）</text>
+<text x="170" y="51" font-size="18" fill="#333" text-anchor="middle">×</text>
+<polygon points="245.8,45 239.7,49.7 239.8,57.3 232.4,55.5 226.5,60.4 223.3,53.4 215.8,51.8 219.2,45 215.8,38.2 223.3,36.6 226.5,29.6 232.4,34.5 239.8,32.7 239.7,40.3" fill="#e6d7a3" stroke="#8d6e2f" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="230" y="76" font-size="11" fill="#333" text-anchor="middle">しわ（純系）</text>
+<line x1="170" y1="84" x2="170" y2="95.1" stroke="#333" stroke-width="1.5" stroke-linecap="round"/><polygon points="170,100 166.8,93 173.2,93" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="170" cy="120" r="15" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5"/>
+<text x="215" y="125" font-size="12" fill="#333" text-anchor="start">X：すべて丸</text>
+<line x1="170" y1="142" x2="170" y2="167.1" stroke="#333" stroke-width="1.5" stroke-linecap="round"/><polygon points="170,172 166.8,165 173.2,165" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<text x="178" y="162" font-size="11" fill="#777" text-anchor="start">自家受粉</text>
+<circle cx="120" cy="195" r="15" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5"/>
+<text x="150" y="200" font-size="14" fill="#333" text-anchor="middle">：</text>
+<polygon points="195.8,195 189.7,199.7 189.8,207.3 182.4,205.5 176.5,210.4 173.3,203.4 165.8,201.8 169.2,195 165.8,188.2 173.3,186.6 176.5,179.6 182.4,184.5 189.8,182.7 189.7,190.3" fill="#e6d7a3" stroke="#8d6e2f" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="210" y="200" font-size="12" fill="#333" text-anchor="start">＝ 3：1（数の比）</text>
+<text x="120" y="226" font-size="11" fill="#333" text-anchor="middle">丸</text>
+<text x="180" y="226" font-size="11" fill="#333" text-anchor="middle">しわ</text>
+</svg>

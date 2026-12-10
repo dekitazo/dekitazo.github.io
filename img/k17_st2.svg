@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 224" font-family="sans-serif" font-size="13">
+<rect width="340" height="224" fill="#fff" rx="12"/>
+<defs><pattern id="mud" width="8" height="5" patternUnits="userSpaceOnUse"><rect width="8" height="5" fill="#d7ccc8"/><line x1="0" y1="2.5" x2="8" y2="2.5" stroke="#8d6e63" stroke-width="0.8"/></pattern><pattern id="sand" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fff8e1"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8d6e2f"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8d6e2f"/></pattern><pattern id="grav" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#efebe9"/><circle cx="3.5" cy="3.5" r="2.6" fill="#fff" stroke="#5d4037" stroke-width="0.9"/><circle cx="9" cy="9" r="2.2" fill="#fff" stroke="#5d4037" stroke-width="0.9"/></pattern><pattern id="tuff" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#616161"/><path d="M1,2 L3,5 L5,2" fill="none" stroke="#fff" stroke-width="0.9"/></pattern></defs>
+<clipPath id="lf"><polygon points="96,62 236,62 186,196 96,196"/></clipPath><clipPath id="rt"><polygon points="236,62 326,62 326,196 186,196"/></clipPath>
+<rect x="96" y="62" width="230" height="30" fill="url(#sand)" stroke="#333" stroke-width="1" clip-path="url(#lf)"/>
+<rect x="96" y="92" width="230" height="30" fill="url(#mud)" stroke="#333" stroke-width="1" clip-path="url(#lf)"/>
+<rect x="96" y="122" width="230" height="30" fill="url(#sand)" stroke="#333" stroke-width="1" clip-path="url(#lf)"/>
+<rect x="96" y="152" width="230" height="44" fill="url(#grav)" stroke="#333" stroke-width="1" clip-path="url(#lf)"/>
+<rect x="96" y="62" width="230" height="46" fill="url(#sand)" stroke="#333" stroke-width="1" clip-path="url(#rt)"/>
+<rect x="96" y="108" width="230" height="30" fill="url(#mud)" stroke="#333" stroke-width="1" clip-path="url(#rt)"/>
+<rect x="96" y="138" width="230" height="30" fill="url(#sand)" stroke="#333" stroke-width="1" clip-path="url(#rt)"/>
+<rect x="96" y="168" width="230" height="28" fill="url(#grav)" stroke="#333" stroke-width="1" clip-path="url(#rt)"/>
+<rect x="96" y="30" width="230" height="32" fill="url(#mud)" stroke="#333" stroke-width="1" rx="0"/>
+<line x1="236" y1="62" x2="186" y2="196" stroke="#e53935" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="96" y="30" width="230" height="166" fill="none" stroke="#333" stroke-width="1.5" rx="0"/>
+<line x1="232" y1="84" x2="262" y2="88" stroke="#e53935" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="50" font-size="14" fill="#333" text-anchor="start" font-weight="bold">e</text>
+<text x="36" y="50" font-size="11" fill="#777" text-anchor="start">泥岩</text>
+<text x="20" y="80" font-size="14" fill="#333" text-anchor="start" font-weight="bold">d</text>
+<text x="36" y="80" font-size="11" fill="#777" text-anchor="start">砂岩</text>
+<text x="20" y="111" font-size="14" fill="#333" text-anchor="start" font-weight="bold">c</text>
+<text x="36" y="111" font-size="11" fill="#777" text-anchor="start">泥岩</text>
+<text x="20" y="141" font-size="14" fill="#333" text-anchor="start" font-weight="bold">b</text>
+<text x="36" y="141" font-size="11" fill="#777" text-anchor="start">砂岩</text>
+<text x="20" y="178" font-size="14" fill="#333" text-anchor="start" font-weight="bold">a</text>
+<text x="36" y="178" font-size="11" fill="#777" text-anchor="start">れき岩</text>
+<rect x="271" y="82" width="26" height="14" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="284" y="92" font-size="11" fill="#e53935" text-anchor="middle">断層</text>
+<rect x="93" y="133" width="94" height="13" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="140" y="142" font-size="10" fill="#333" text-anchor="middle">アンモナイトの化石</text>
+<rect x="102" y="73" width="64" height="13" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="134" y="82" font-size="10" fill="#333" text-anchor="middle">サンゴの化石</text>
+<text x="211" y="214" font-size="11" fill="#777" text-anchor="middle">がけに見える地層（a〜e は層の名前）</text>
+</svg>

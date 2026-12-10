@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 246" font-family="sans-serif" font-size="13">
+<rect width="340" height="246" fill="#fff" rx="12"/>
+<defs><pattern id="mud" width="8" height="5" patternUnits="userSpaceOnUse"><rect width="8" height="5" fill="#d7ccc8"/><line x1="0" y1="2.5" x2="8" y2="2.5" stroke="#8d6e63" stroke-width="0.8"/></pattern><pattern id="sand" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fff8e1"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8d6e2f"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8d6e2f"/></pattern><pattern id="grav" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#efebe9"/><circle cx="3.5" cy="3.5" r="2.6" fill="#fff" stroke="#5d4037" stroke-width="0.9"/><circle cx="9" cy="9" r="2.2" fill="#fff" stroke="#5d4037" stroke-width="0.9"/></pattern><pattern id="tuff" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#616161"/><path d="M1,2 L3,5 L5,2" fill="none" stroke="#fff" stroke-width="0.9"/></pattern></defs>
+<line x1="58" y1="40" x2="64" y2="40" stroke="#333" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="44" font-size="11" fill="#333" text-anchor="end">0</text>
+<line x1="58" y1="96" x2="64" y2="96" stroke="#333" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="100" font-size="11" fill="#333" text-anchor="end">10</text>
+<line x1="58" y1="152" x2="64" y2="152" stroke="#333" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="156" font-size="11" fill="#333" text-anchor="end">20</text>
+<line x1="58" y1="208" x2="64" y2="208" stroke="#333" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="212" font-size="11" fill="#333" text-anchor="end">30</text>
+<text x="40" y="28" font-size="10" fill="#777" text-anchor="middle">深さ〔m〕</text>
+<rect x="72" y="40" width="50" height="44.8" fill="url(#mud)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="72" y="84.8" width="50" height="33.6" fill="url(#sand)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="125.5" y="94.6" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="134" y="106.6" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">ア</text>
+<rect x="72" y="118.4" width="50" height="11.2" fill="url(#tuff)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="72" y="129.6" width="50" height="78.4" fill="url(#grav)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="125.5" y="161.8" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="134" y="173.8" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">イ</text>
+<text x="97" y="28" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">地点X</text>
+<rect x="200" y="40" width="50" height="33.6" fill="url(#sand)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="253.5" y="49.8" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="262" y="61.8" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">ウ</text>
+<rect x="200" y="73.6" width="50" height="44.8" fill="url(#mud)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="253.5" y="89" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="262" y="101" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">エ</text>
+<rect x="200" y="118.4" width="50" height="33.6" fill="url(#sand)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="253.5" y="128.2" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="262" y="140.2" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">オ</text>
+<rect x="200" y="152" width="50" height="11.2" fill="url(#tuff)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="200" y="163.2" width="50" height="44.8" fill="url(#grav)" stroke="#333" stroke-width="1" rx="0"/>
+<rect x="253.5" y="178.6" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="262" y="190.6" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">カ</text>
+<text x="225" y="28" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">地点Y</text>
+<rect x="20" y="222" width="18" height="12" fill="url(#mud)" stroke="#333" stroke-width="1" rx="0"/>
+<text x="43" y="233" font-size="11" fill="#333" text-anchor="start">泥岩</text>
+<rect x="98" y="222" width="18" height="12" fill="url(#sand)" stroke="#333" stroke-width="1" rx="0"/>
+<text x="121" y="233" font-size="11" fill="#333" text-anchor="start">砂岩</text>
+<rect x="176" y="222" width="18" height="12" fill="url(#grav)" stroke="#333" stroke-width="1" rx="0"/>
+<text x="199" y="233" font-size="11" fill="#333" text-anchor="start">れき岩</text>
+<rect x="254" y="222" width="18" height="12" fill="url(#tuff)" stroke="#333" stroke-width="1" rx="0"/>
+<text x="277" y="233" font-size="11" fill="#333" text-anchor="start">凝灰岩</text>
+</svg>

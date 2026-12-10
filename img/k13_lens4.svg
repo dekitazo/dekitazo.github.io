@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185" font-family="sans-serif" font-size="13">
+<rect width="340" height="185" fill="#fff" rx="12"/>
+<line x1="10" y1="30" x2="10" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="30" x2="30" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="30" x2="50" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="70" y1="30" x2="70" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="90" y1="30" x2="90" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="110" y1="30" x2="110" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="130" y1="30" x2="130" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="150" y1="30" x2="150" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="170" y1="30" x2="170" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="190" y1="30" x2="190" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="210" y1="30" x2="210" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="230" y1="30" x2="230" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="250" y1="30" x2="250" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="270" y1="30" x2="270" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="290" y1="30" x2="290" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="310" y1="30" x2="310" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="330" y1="30" x2="330" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="30" x2="330" y2="30" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="50" x2="330" y2="50" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="70" x2="330" y2="70" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="90" x2="330" y2="90" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="110" x2="330" y2="110" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="130" x2="330" y2="130" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="150" x2="330" y2="150" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="170" x2="330" y2="170" stroke="#dcdcdc" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="90" x2="330" y2="90" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+<ellipse cx="110" cy="90" rx="7" ry="55" fill="#d6ecff" stroke="#1e88e5" stroke-width="1.5"/>
+<line x1="110" y1="27" x2="110" y2="153" stroke="#1e88e5" stroke-width="1" stroke-dasharray="4 3" stroke-linecap="round"/>
+<line x1="50" y1="90" x2="50" y2="76.3" stroke="#333" stroke-width="3" stroke-linecap="round"/><polygon points="50,70 54,79 46,79" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="51" width="28" height="15" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="50" y="62" font-size="12" fill="#333" text-anchor="middle">物体</text>
+<line x1="230" y1="90" x2="230" y2="123.7" stroke="#777" stroke-width="3" stroke-linecap="round"/><polygon points="230,130 225.9,121 234.1,121" fill="#777" stroke="#777" stroke-width="1" stroke-linejoin="round"/>
+<rect x="244" y="125" width="16" height="15" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="252" y="136" font-size="12" fill="#777" text-anchor="middle">像</text>
+<circle cx="130" cy="90" r="3" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="121.5" y="70" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="130" y="82" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">ア</text>
+<circle cx="150" cy="90" r="3" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="141.5" y="70" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="150" y="82" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">イ</text>
+<circle cx="170" cy="90" r="3" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="161.5" y="70" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="170" y="82" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">ウ</text>
+<circle cx="190" cy="90" r="3" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="181.5" y="70" width="17" height="16" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="190" y="82" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">エ</text>
+<rect x="84" y="13" width="52" height="15" fill="#fff" stroke="none" stroke-width="0" rx="0"/><text x="110" y="24" font-size="12" fill="#1e88e5" text-anchor="middle">凸レンズ</text>
+</svg>

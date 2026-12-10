@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" font-family="sans-serif" font-size="13">
+<rect width="340" height="190" fill="#fff" rx="12"/>
+<text x="210" y="22" font-size="12" fill="#333" text-anchor="middle">親2の生殖細胞</text>
+<text x="64" y="120" font-size="12" fill="#333" text-anchor="middle">親1の</text>
+<text x="64" y="136" font-size="12" fill="#333" text-anchor="middle">生殖細胞</text>
+<rect x="130" y="60" width="160" height="112" fill="#fff" stroke="#333" stroke-width="1.5" rx="0"/>
+<line x1="210" y1="60" x2="210" y2="172" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="130" y1="116" x2="290" y2="116" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+<text x="170" y="50" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">A</text>
+<text x="250" y="50" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">a</text>
+<text x="116" y="94" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">A</text>
+<text x="116" y="150" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">a</text>
+<text x="170" y="95" font-size="18" fill="#333" text-anchor="middle">①</text>
+<text x="250" y="95" font-size="18" fill="#333" text-anchor="middle">②</text>
+<text x="170" y="151" font-size="18" fill="#333" text-anchor="middle">③</text>
+<text x="250" y="151" font-size="18" fill="#333" text-anchor="middle">④</text>
+</svg>

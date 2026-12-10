@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 256" font-family="sans-serif" font-size="13">
+<rect width="340" height="256" fill="#fff" rx="12"/>
+<rect x="12" y="10" width="316" height="104" fill="#fafafa" stroke="#bdbdbd" stroke-width="1" rx="8"/>
+<rect x="68" y="70" width="44" height="34" fill="#f3e2cf" stroke="#bf6a1e" stroke-width="1.5" rx="3"/>
+<line x1="68" y1="75.7" x2="112" y2="75.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="68" y1="81.3" x2="112" y2="81.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="68" y1="87" x2="112" y2="87" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="68" y1="92.7" x2="112" y2="92.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="68" y1="98.3" x2="112" y2="98.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<rect x="81" y="18" width="18" height="40" fill="#ef9a9a" stroke="#b71c1c" stroke-width="1.5" rx="0"/>
+<text x="90" y="51" font-size="13" fill="#b71c1c" text-anchor="middle" font-weight="bold">N</text>
+<line x1="110" y1="24" x2="110" y2="48.4" stroke="#333" stroke-width="2.2" stroke-linecap="round"/><polygon points="110,54 106.4,46 113.6,46" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<text x="200" y="50" font-size="12" fill="#333" text-anchor="middle">N極をコイルに近づけると、</text>
+<text x="200" y="70" font-size="12" fill="#333" text-anchor="middle">検流計の針は右にふれた。</text>
+<rect x="28" y="180" width="44" height="34" fill="#f3e2cf" stroke="#bf6a1e" stroke-width="1.5" rx="3"/>
+<line x1="28" y1="185.7" x2="72" y2="185.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="191.3" x2="72" y2="191.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="197" x2="72" y2="197" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="202.7" x2="72" y2="202.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="208.3" x2="72" y2="208.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<rect x="41" y="128" width="18" height="40" fill="#ef9a9a" stroke="#b71c1c" stroke-width="1.5" rx="0"/>
+<text x="50" y="161" font-size="13" fill="#b71c1c" text-anchor="middle" font-weight="bold">N</text>
+<line x1="70" y1="164" x2="70" y2="139.6" stroke="#333" stroke-width="2.2" stroke-linecap="round"/><polygon points="70,134 73.6,142 66.4,142" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<text x="50" y="231" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">ア</text>
+<text x="50" y="246" font-size="11" fill="#777" text-anchor="middle">遠ざける</text>
+<rect x="108" y="180" width="44" height="34" fill="#f3e2cf" stroke="#bf6a1e" stroke-width="1.5" rx="3"/>
+<line x1="108" y1="185.7" x2="152" y2="185.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="108" y1="191.3" x2="152" y2="191.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="108" y1="197" x2="152" y2="197" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="108" y1="202.7" x2="152" y2="202.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="108" y1="208.3" x2="152" y2="208.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<rect x="121" y="128" width="18" height="40" fill="#90caf9" stroke="#0d47a1" stroke-width="1.5" rx="0"/>
+<text x="130" y="161" font-size="13" fill="#0d47a1" text-anchor="middle" font-weight="bold">S</text>
+<line x1="150" y1="134" x2="150" y2="158.4" stroke="#333" stroke-width="2.2" stroke-linecap="round"/><polygon points="150,164 146.4,156 153.6,156" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<text x="130" y="231" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">イ</text>
+<text x="130" y="246" font-size="11" fill="#777" text-anchor="middle">近づける</text>
+<rect x="188" y="180" width="44" height="34" fill="#f3e2cf" stroke="#bf6a1e" stroke-width="1.5" rx="3"/>
+<line x1="188" y1="185.7" x2="232" y2="185.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="188" y1="191.3" x2="232" y2="191.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="188" y1="197" x2="232" y2="197" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="188" y1="202.7" x2="232" y2="202.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="188" y1="208.3" x2="232" y2="208.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<rect x="201" y="128" width="18" height="40" fill="#90caf9" stroke="#0d47a1" stroke-width="1.5" rx="0"/>
+<text x="210" y="161" font-size="13" fill="#0d47a1" text-anchor="middle" font-weight="bold">S</text>
+<line x1="230" y1="164" x2="230" y2="139.6" stroke="#333" stroke-width="2.2" stroke-linecap="round"/><polygon points="230,134 233.6,142 226.4,142" fill="#333" stroke="#333" stroke-width="1" stroke-linejoin="round"/>
+<text x="210" y="231" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">ウ</text>
+<text x="210" y="246" font-size="11" fill="#777" text-anchor="middle">遠ざける</text>
+<rect x="268" y="180" width="44" height="34" fill="#f3e2cf" stroke="#bf6a1e" stroke-width="1.5" rx="3"/>
+<line x1="268" y1="185.7" x2="312" y2="185.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="268" y1="191.3" x2="312" y2="191.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="268" y1="197" x2="312" y2="197" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="268" y1="202.7" x2="312" y2="202.7" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<line x1="268" y1="208.3" x2="312" y2="208.3" stroke="#bf6a1e" stroke-width="1" stroke-linecap="round"/>
+<rect x="281" y="158" width="18" height="40" fill="#ef9a9a" stroke="#b71c1c" stroke-width="1.5" rx="0"/>
+<text x="290" y="191" font-size="13" fill="#b71c1c" text-anchor="middle" font-weight="bold">N</text>
+<text x="290" y="231" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">エ</text>
+<text x="290" y="246" font-size="11" fill="#777" text-anchor="middle">中で静止</text>
+</svg>

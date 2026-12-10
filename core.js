@@ -93,6 +93,8 @@ window.DEKITAZO_CORE = (() => {
     let choices = shuffle([q.a, ...distractors(q, all)]);
     // 選択肢が全部「AとB」の形（文の正誤の組み合わせ）のときは、入試と同じく記号の順に並べる
     if (choices.every(c => /^[A-Fア-カ]と[A-Fア-カ]$/.test(c))) choices = choices.slice().sort();
+    // 図の記号をそのまま選ぶ問い（ア・イ・ウ・エ）も、記号の順に並べる
+    if (choices.every(c => /^[A-Fア-カ]$/.test(c))) choices = choices.slice().sort();
     return { q, reverse: false, prompt: q.q, choices, answer: q.a };
   };
   // 正解・不正解のときに出す文（アプリ本体と同じ）
